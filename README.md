@@ -5,7 +5,7 @@
 A native Windows port of Impulse Tracker 2.14, with Classic and HQ interfaces, Windows audio and MIDI, and WAV export.
 
 <p align="center"><strong><a href="https://github.com/qo0d/impulse-tracker-win/releases/latest">DOWNLOAD</a></strong></p>
-<p align="center"><strong><a href="https://github.com/qo0d/impulse-tracker-win/releases/latest">Impulse Tracker Studio</a></strong></p>
+<p align="center"><strong><a href="https://tessera.tv/studio">Impulse Tracker Studio</a></strong></p>
 
 
 Extract the ZIP and run `impulse-tracker.exe`.<br>
