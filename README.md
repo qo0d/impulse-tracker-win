@@ -26,7 +26,16 @@ Press **Ctrl+Shift+G** to switch between Classic and HQ.
 - WASAPI, ASIO and waveOut audio output.
 - Nearest, Linear, Cubic and Sinc8 interpolation.
 - Windows MIDI input and output.
+- Play in sync with your DAW
+- Ableton Link & Link Audio — Share tempo and playback with Link-enabled apps, and stream Studio’s stereo mix to Link Audio-compatible software.
 - VST3 instruments and effects with native plugin editors.
+- Pattern + instruments — Your notes and sound editor, side by side.
+- Continuous Follow — Follow playback across patterns with the current row fixed in view.
+- Per-step envelopes — Choose AY/YM envelope shapes for individual steps.
+- Arkos Tracker import — Turn supported Arkos Tracker 3 songs into editable patterns and chip instruments.
+- Visual tips — Discover tools and shortcuts through illustrated tips.
+- Recovery autosave — Keep recovery copies without overwriting original files.
+- Play in sync with your DAW — Share tempo and beat through Link, and send your stereo mix through Link Audio.
 - Master, channel and instrument effect chains.
 - Built-in Drum, Bass and Poly synthesizers.
 - Synth presets, envelopes, filters, modulation and pattern control.
