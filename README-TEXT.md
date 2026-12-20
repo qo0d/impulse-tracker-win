@@ -1,111 +1,74 @@
 # Impulse Tracker — Native Windows Port
 
-> **Two interface styles: press Ctrl+Shift+G to switch between Classic and HQ (Hi-Res). Try both!**
+A free native Windows x64 port of Impulse Tracker 2.14 by Jeffrey Lim.
+Independent Windows port by **dYNAX / Tessera**.
 
-A native Windows x64 port of Impulse Tracker, based on the original source
-code by Jeffrey Lim. The DOS-era workflow and original tracker logic are
-retained, with native Windows audio, MIDI and window handling.
-
-Windows port by **dYNAX (qo0d)** — [tessera.tv](https://tessera.tv).
-
-Current release: **v0.3.0**. See [CHANGELOG.md](CHANGELOG.md) for
-changes and [RELEASE-NOTES.md](RELEASE-NOTES.md) for release details.
+Current free release: **Classic Lite 0.3.2 Beta**.
+[Features](README.md) · [Changelog](CHANGELOG.md) · [Release notes](RELEASE-NOTES.md)
 
 ## DOWNLOAD AND RUN
 
-The public Windows x64 package contains the application, documentation and
-example modules. No standalone sound bank is bundled. One public package is available;
-there is no Lite edition for this release.
+[Download Classic Lite 0.3.2 Beta](https://tessera.tv/downloads/classic/0.3.2/ImpulseTracker-Classic-Lite-0.3.2-Portable.zip)
 
-The public build retains Classic and HQ interfaces, Demo and the NFO viewer.
-AI assistance and the advanced waveform editor/chopper are not part of this
-package. Ordinary sample loading, audition and parameter controls remain.
-Download `impulse-tracker-windows-x64-v0.3.0.zip` and check it against the
-accompanying `SHA256SUMS.txt`. Interactive Windows validation passed before publication.
+1. Extract the entire ZIP into a writable local folder.
+2. Run `impulse-tracker.exe`. No installer or administrator access is required.
+3. Press **F9** to load a module, **F5** to play and **F8** to stop.
+4. Press **Ctrl+Shift+G** to switch between Classic and HQ; **Alt+Enter** toggles fullscreen.
 
-1. Extract the entire ZIP to a writable folder.
-2. Run `impulse-tracker.exe`. No Python or development tools are required.
-3. Press **Ctrl+O** to open a module, **F5** to play and **F8** to stop.
+Windows 10/11 x64. Keep the folder together: portable settings are saved beside
+the executable. Do not run from inside the ZIP or a protected system directory.
+When updating, extract into a new folder and keep your previous folder and songs.
+The executable is unsigned and Windows may ask you to confirm the publisher.
 
-The application saves its preferences and caches locally. See `START-HERE.txt`
-in the ZIP for keyboard shortcuts and further instructions.
+The expected ZIP SHA256 is listed in [RELEASE-NOTES.md](RELEASE-NOTES.md).
+The current download is hosted on Tessera; older GitHub release assets are historical.
 
-## FEATURES / WINDOWS PORT 0.3.0
+## FREE EDITION
 
-This release includes the features below; some original features remain incomplete.
-Interactive Windows validation passed before publication. Hardware-specific audio
-and MIDI behavior still depends on the installed devices and drivers.
+Classic Lite includes Classic/HQ layouts, CRT display effects, pattern and
+instrument editing, F5 channel/scopes views, Windows audio and MIDI, online module
+browsing, ZIP browsing, music-reactive Demo scenes and the ANSI/NFO viewer.
+Load IT, S3M, XM, MOD, MTM and 669 modules; saving uses IT format.
+Imported songs are converted to the editor model. Keep backups of original files.
 
-- Load IT, S3M, MOD, XM, MTM and 669 songs; save edited songs as IT.
-- Edit patterns and instrument mappings; load, audition and configure samples.
-- Press **Ctrl+Shift+G** to switch between Classic and HQ interfaces with adaptive layouts.
-- View music-reactive Demo scenes and the portrait ANSI/NFO artwork.
-- Export stereo 16-bit / 44100 Hz WAV files.
-- Use native Windows MIDI input/output and an adaptive tracker interface.
-- Choose WASAPI, an installed ASIO driver, or waveOut in Playback Menu -> Driver Screen.
-- Enable stereo-linked output peak protection without changing module volumes.
+VST3 hosting, built-in Studio synthesizers and AI Assistant are not included.
+[Impulse Tracker Studio](https://tessera.tv/studio) is a separate paid edition.
+See its [features and current limitations](https://tessera.tv/studio/features).
+You can also explore the [Web Player](https://tessera.tv/studio/web-player).
 
-Known limitations include unsupported stereo samples inside IT songs,
-incomplete original commands and formats, and reported audio crackle still
-under investigation. External MIDI audio is not included in WAV exports.
-Back up important modules before editing them with this version.
+## AUDIO AND WAV EXPORT
 
-## Native Windows audio and WAV rendering
+Open **Shift+F5** for audio settings. Choose WASAPI shared, an installed ASIO
+driver, or waveOut. Available interpolation modes are Nearest, Linear, Cubic,
+Sinc8 and Sinc16; the default is Linear. Interpolation applies to playback and WAV export.
+Boundary declick and output peak protection are separately selectable.
 
-- **WASAPI shared** — native Windows playback through the system audio engine.
-- **ASIO** — use an installed ASIO driver, its supported buffer sizes and control
-  panel. Actual latency depends on the device and driver.
-- **waveOut** — an alternative Windows output backend and compatibility fallback.
-- **Interpolation:** Nearest (no interpolation), Linear, Cubic and Sinc8.
-  Choose a playback character in **Playback Menu > Driver Screen** (Shift+F5).
-- **Boundary declick** and **output peak protection** are separately selectable.
-- **LUFS-S loudness metering and output peak meters.**
-- **File Menu > Render WAV** exports stereo 16-bit / 44.1 kHz audio offline.
-  It uses the module's Mix Volume, selected interpolation, boundary declick and
-  peak protection settings. The master slider changes that module Mix Volume,
-  so its setting is included in the render. Windows/device volume is not included.
-  External MIDI instrument audio is not captured.
-
-The original tracker workflow and musical playback logic are retained, with
-additional output options for Windows. This is not a promise of bit-identical
-DOS output or universally better sound. The original IT already supported
-interpolation and disk writing, including cubic-spline disk output; the Windows
-port offers its own selectable resampling implementation, including Sinc8.
-
-## Why no bundled sample bank?
-
-The experimental synthesized starter bank did not meet the sound-quality standard
-we want for this release, so it has been left out. The package includes example
-songs with their embedded sounds. Loading your own samples and instruments remains
-available; no separate sound-bank edition is offered.
+**File Menu > Render WAV** exports stereo audio. External MIDI hardware audio
+is not captured. Device-specific ASIO and MIDI behavior depends on your hardware
+and drivers; this beta does not promise bit-identical DOS output or complete
+compatibility with every historical module.
 
 ## EXAMPLE MODULES
 
-The public package includes two original Impulse Tracker examples:
-
-- **Blue Flame** — Chris Jarvis (`CHRIS31B.IT`).
-- **Drifting Onwards** — Jeffrey Lim (`JEFF93.IT`).
-
-Open them from `songs/it214v5`. [SONG-CREDITS.md](SONG-CREDITS.md) records their
-origin, hashes and rights information. They are not licensed under the starter
-bank's CC0 dedication or the program's BSD license.
+Example songs retain their separate rights. See the package's
+`licenses/SONG-CREDITS.md` and this repository's [song credits](SONG-CREDITS.md).
+They are not covered by the program's BSD license.
 
 ## CREDITS AND LICENSE
 
 Original Impulse Tracker: **Jeffrey Lim**.
-Native Windows port: **dYNAX (qo0d)**.
-Full scene credits and greetings are in [release.nfo](release.nfo).
+Native Windows port and Studio: **dYNAX / Tessera**.
+This is an independent project; no endorsement by the original author is implied.
 
-The original code's BSD 3-Clause copyright, terms and disclaimer are preserved
-in [LICENSE](LICENSE). See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)
-for upstream and asset information. This is an independent port.
+Original code terms are preserved in [LICENSE](LICENSE). See
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and the downloadable package's
+`licenses/` directory for dependency and asset notices.
 
-This repository currently distributes the Windows application and its
-documentation. The native port's source code is not included.
+This repository distributes the Windows application and its documentation.
+The native port's source code is not included.
 
 ## REPORTING PROBLEMS
 
-Use this repository's **Issues** tab. Include the build filename, Windows
-version, audio/MIDI device, steps to reproduce and expected behavior.
-If a module is required to reproduce the problem, share it only if you have
-permission to do so.
+Use this repository's [Issues](https://github.com/qo0d/impulse-tracker-win/issues).
+Include edition, version, Windows version, audio/MIDI device, steps to reproduce
+and expected behavior. Share a reproducing module only if you have permission.

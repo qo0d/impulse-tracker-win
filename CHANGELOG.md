@@ -4,6 +4,20 @@ Versions here refer to the native Windows port, independently of the original
 Impulse Tracker 2.14 version. Entries describe prepared release packages;
 GitHub publication is a separate step.
 
+## 0.3.2 Beta — Published on Tessera 2026-12-20
+
+Current free distribution: **Classic Lite**, separate from paid Studio. The earlier
+0.3.0 package terminology below is retained as release history.
+
+- Sinc16 interpolation for playback and WAV export.
+- Demozoo search without a personal API key.
+- Download status feedback in the online module browser.
+- Correct XM import when an envelope loop ends one point beyond the available nodes.
+- Portable Windows x64 package with updated startup instructions and edition details.
+
+[Download Classic Lite 0.3.2 Beta](https://tessera.tv/downloads/classic/0.3.2/ImpulseTracker-Classic-Lite-0.3.2-Portable.zip).
+See [release notes](RELEASE-NOTES.md) for the package checksum and installation steps.
+
 ## 0.3.0 — Published 2026-10-19
 
 ### Added and changed
